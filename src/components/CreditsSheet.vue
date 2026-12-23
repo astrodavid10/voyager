@@ -9,8 +9,8 @@
         Voyager 1 launched in 1977, when a brand-new home computer came with 4 kilobytes of memory. It flew past
         Jupiter and Saturn, took the only picture of our whole solar system from the outside, and became the
         first spacecraft in interstellar space. Its twin, Voyager 2, is still the only visitor Uranus and
-        Neptune have ever had. Nearly fifty years on, both are still phoning home. And in November 2026,
-        Voyager 1 gets so far away that a radio message from Earth takes a whole day to reach it.
+        Neptune have ever had. Nearly fifty years on, both are still phoning home. And since November 2026,
+        Voyager 1 has been so far away that a radio message from Earth takes more than a day to reach it.
       </p>
       <p>
         Explore where they are right now, how they got there, what they found at the edge of the Sun's bubble,
@@ -61,16 +61,14 @@
         </li>
       </ul>
 
-      <p class="cs-fine">Created by A. David Weigel.</p>
+      <p class="cs-fine">Created by A. David Weigel, Cupola Creative Labs.</p>
 
-      <!-- Institutional lockup stays ONE image (brand kit: the planetarium
-           wordmark never appears without the USSRC logo); see sol/InfoModal. -->
       <div class="cs-logos">
         <a
-          class="cs-logo-link" href="https://www.rocketcenter.com/INTUITIVEPlanetarium" target="_blank"
-          rel="noopener" aria-label="INTUITIVE Planetarium at the U.S. Space &amp; Rocket Center"
+          class="cs-logo-link" href="https://cupolacreativelabs.io/" target="_blank"
+          rel="noopener" aria-label="Cupola Creative Labs"
         >
-          <img class="cs-logo-ip" src="../assets/ip-ussrc.png" alt="INTUITIVE Planetarium at the U.S. Space &amp; Rocket Center">
+          <img class="cs-logo-maker" src="../assets/cupola-horizontal-color-on-dark.svg" alt="Cupola Creative Labs">
         </a>
         <a class="cs-attr" href="https://www.cosmicds.cfa.harvard.edu/" target="_blank" rel="noopener">
           <img src="../assets/logo_cosmicds.png" alt="CosmicDS">
@@ -165,7 +163,7 @@ export default defineComponent({
   display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 14px; padding-top: 14px;
   border-top: 1px solid rgba(160, 170, 255, 0.18);
 }
-.cs-logo-ip { display: block; max-width: 13rem; height: auto; }
+.cs-logo-maker { display: block; width: 13rem; height: auto; margin: 10px; } // brand guide: at least 200px on screen
 .cs-attr {
   display: flex; align-items: center; gap: 10px; color: #dfe3ff !important; text-decoration: none; font-size: 14px;
   img { width: 28px; height: 28px; object-fit: contain; }

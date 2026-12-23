@@ -1,8 +1,8 @@
 # Voyager: one light-day from home
 
-An interactive companion to the INTUITIVE® Planetarium show: where Voyager 1 and 2 are right now, how they got there, what they found at the edge of the Sun's bubble, and how far the Sun's gravity really reaches.
+An interactive companion to the planetarium show: where Voyager 1 and 2 are right now, how they got there, what they found at the edge of the Sun's bubble, and how far the Sun's gravity really reaches.
 
-**Live:** https://astrodavid10.github.io/voyager/
+**Live:** https://cupola.studio/voyager/
 
 - Opens on today: Voyager 1's one-way light time from Earth, counting down to **one light-day (around 18 November 2026)**.
 - A five-chapter story:
@@ -47,7 +47,7 @@ The `pipeline/` folder holds the Python generators. Run them in an env with nump
 - Pulsar map: pulsars identified on the Golden Record cover as decoded by W. R. Johnston. Current values from the ATNF Pulsar Catalogue v2.9.0 (Manchester et al. 2005).
 - Future flybys: Bailer-Jones & Farnocchia 2019 (RNAAS 3, 59), with Gaia DR3 positions.
 - Golden Record cover: NASA/JPL.
-- Interactive: INTUITIVE® Planetarium at the U.S. Space & Rocket Center, with CosmicDS.
+- Interactive: A. David Weigel, Cupola Creative Labs, with CosmicDS. First developed for the INTUITIVE® Planetarium, U.S. Space & Rocket Center.
 - 3D overlay bridge: adapted from `three-wwt` (license in `src/three/three-wwt/LICENSE`).
 
 ## Development

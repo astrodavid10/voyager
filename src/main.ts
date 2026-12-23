@@ -23,7 +23,7 @@ document.addEventListener("gesturestart", (e) => e.preventDefault(), { passive: 
 // installs the engine on this app when it loads (sol footgun 5 / AUDIT-UI #4).
 const app = createApp(App, {
   kioskMode: boolParam("kiosk"),
-  kioskHomeUrl: "https://astrodavid10.github.io/voyager/",
+  kioskHomeUrl: "https://cupola.studio/voyager/",
 });
 setAppHandle(app);
 app.component("font-awesome-icon", FontAwesomeIcon).mount("#app");
